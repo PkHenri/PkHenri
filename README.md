@@ -54,7 +54,6 @@ Jogo 2D desenvolvido em grupo para a Feira do Empreendedor da ETEC, com temátic
 ## 🌍 Idiomas
 
 - Português (nativo)
-- Francês (~A2, estudando para o B1)
 - Inglês (~A1–A2)
 
 ## 📫 Conecte-se
